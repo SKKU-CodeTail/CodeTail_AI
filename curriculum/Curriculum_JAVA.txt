@@ -1,0 +1,19 @@
+{
+"초급_week1": ["Introduction to Java", "Variables", "Data Types"], 
+"초급_week2": ["Control Statements", "Methods", "Arrays"], 
+"초급_week3": ["Object-Oriented Programming", "Classes and Objects", "Inheritance"], 
+"초급_week4": ["Polymorphism", "Abstract Classes and Interfaces", "Exceptions"], 
+"초급_week5": ["Basic Input and Output", "Files and Streams", "Collections"],
+
+"중급_week1": ["Advanced Inheritance", "Packages and Interfaces", "Multithreaded Programming"], 
+"중급_week2": ["Networking", "Working with TCP and IP Sockets", "Working with UDP Sockets"], 
+"중급_week3": ["Java Database Connectivity (JDBC)", "GUI Programming", "Event Handling"], 
+"중급_week4": ["Swing Programming", "Layout Management", "Applets"], 
+"중급_week5": ["Advanced Input and Output", "Serialization", "Reflection"],
+
+"고급_week1": ["JavaBeans", "RMI", "Servlets and JSP"], 
+"고급_week2": ["JNDI", "JavaMail", "JAXP and JAXB"], 
+"고급_week3": ["Annotations", "Generics", "Lambda Expressions"], 
+"고급_week4": ["Concurrency Utilities", "Socket Options", "NIO.2"], 
+"고급_week5": ["Java Security", "JMX", "JUnit"]
+}

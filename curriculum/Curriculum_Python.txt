@@ -1,0 +1,77 @@
+{
+  "초급_week1": [
+    "Introduction to Python",
+    "Variables",
+    "Data Types"
+  ],
+  "초급_week2": [
+    "Operators",
+    "Control Statements",
+    "Functions"
+  ],
+  "초급_week3": [
+    "Lists",
+    "Tuples",
+    "Dictionaries"
+  ],
+  "초급_week4": [
+    "File Handling",
+    "Modules",
+    "Exceptions"
+  ],
+  "초급_week5": [
+    "Object-Oriented Programming",
+    "Inheritance",
+    "Polymorphism"
+  ],
+  "중급_week1": [
+    "Advanced OOP Concepts",
+    "Iterators and Generators",
+    "Decorators"
+  ],
+  "중급_week2": [
+    "Regular Expressions",
+    "Web Scraping",
+    "Database Connectivity"
+  ],
+  "중급_week3": [
+    "Data Science Libraries (numpy, pandas)",
+    "Data Visualization (matplotlib, seaborn)",
+    "Machine Learning (scikit-learn)"
+  ],
+  "중급_week4": [
+    "Web Development using Python (Django)",
+    "RESTful API Design",
+    "Testing and Deployment"
+  ],
+  "중급_week5": [
+    "Big Data Processing (Hadoop, Spark)",
+    "Parallel Computing",
+    "Cloud Computing (AWS, GCP)"
+  ],
+  "고급_week1": [
+    "Blockchain Development",
+    "AI and Deep Learning",
+    "Quantum Computing"
+  ],
+  "고급_week2": [
+    "Natural Language Processing (NLP)",
+    "Computer Vision",
+    "Robotics"
+  ],
+  "고급_week3": [
+    "Cybersecurity and Ethical Hacking",
+    "Internet of Things (IoT)",
+    "Augmented and Virtual Reality"
+  ],
+  "고급_week4": [
+    "Advanced Web Development (React, Angular, Vue)",
+    "Backend Development using Node.js",
+    "Mobile App Development (React Native, Flutter)"
+  ],
+  "고급_week5": [
+    "Python for Finance",
+    "Quantitative Trading Strategies",
+    "Risk Management"
+  ]
+}
